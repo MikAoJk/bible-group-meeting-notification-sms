@@ -3,7 +3,7 @@ version = "0.0.1"
 
 val javaVersion = 25
 
-val logbackVersion= "1.6.8"
+val logbackVersion= "1.6.10"
 val logstashEncoderVersion = "9.0"
 val poiVersion = "6.0.1"
 val twilioVersion = "13.3.1"
